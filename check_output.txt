@@ -1,0 +1,11 @@
+Exact rational checks passed. Directed bounds in units 1e-67:
+environment lower (down): 21068
+receiver upper (up): 14619
+gain lower after energy penalty (down): 6449
+180-digit cross-check at xi=9/25
+thermal gap 1.485441560619007e-71
+port information 7.260980343775184e-63
+receiver upper 1.44732015582415e-63
+gain lower 5.813660173096618e-63
+Direct wavefunction port tests: 3 wrong phase rejected: 3
+Both sign branches: normalization, second moment, sine bias, 10 receiver convolutions pass
